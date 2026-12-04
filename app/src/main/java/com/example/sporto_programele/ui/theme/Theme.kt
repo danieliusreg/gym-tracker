@@ -2,8 +2,10 @@ package com.example.sporto_programele.ui.theme
 
 import android.app.Activity
 import androidx.compose.foundation.isSystemInDarkTheme
+import androidx.compose.material3.LocalContentColor
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.runtime.Composable
+import androidx.compose.runtime.CompositionLocalProvider
 import androidx.compose.runtime.SideEffect
 import androidx.compose.ui.platform.LocalView
 import androidx.core.view.WindowCompat
@@ -29,10 +31,9 @@ fun GymTrackerTheme(
         }
     }
 
-    MaterialTheme(
-        colorScheme = if (darkTheme) DarkColors else LightColors,
-        typography = AppTypography,
-        shapes = AppShapes,
-        content = content
-    )
+    val colors = if (darkTheme) DarkColors else LightColors
+    MaterialTheme(colorScheme = colors, typography = AppTypography, shapes = AppShapes) {
+        // Text outside a Surface/Scaffold must still be readable in dark mode.
+        CompositionLocalProvider(LocalContentColor provides colors.onBackground, content = content)
+    }
 }

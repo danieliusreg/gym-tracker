@@ -1,6 +1,7 @@
 package com.example.sporto_programele.data
 
 import android.content.SharedPreferences
+import androidx.core.content.edit
 import kotlinx.coroutines.flow.MutableStateFlow
 import kotlinx.coroutines.flow.StateFlow
 import kotlinx.coroutines.flow.asStateFlow
@@ -37,7 +38,7 @@ class PortfolioRepository(private val prefs: SharedPreferences) {
                 put("paveikslelioNuoroda", p.imageUrl)
             })
         }
-        prefs.edit().putString(KEY, array.toString()).apply()
+        prefs.edit { putString(KEY, array.toString()) }
         _projects.value = list
     }
 

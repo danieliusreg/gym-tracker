@@ -2,6 +2,7 @@ package com.example.sporto_programele.data
 
 import android.content.Context
 import android.content.SharedPreferences
+import androidx.core.content.edit
 import androidx.appcompat.app.AppCompatDelegate
 import kotlinx.coroutines.flow.MutableStateFlow
 import kotlinx.coroutines.flow.StateFlow
@@ -35,19 +36,19 @@ class SettingsRepository(private val prefs: SharedPreferences) {
 
     fun setWeeklyGoal(goal: Int) {
         val value = goal.coerceIn(MIN_GOAL, MAX_GOAL)
-        prefs.edit().putInt(KEY_WEEKLY_GOAL, value).apply()
+        prefs.edit { putInt(KEY_WEEKLY_GOAL, value) }
         _weeklyGoal.value = value
     }
 
     fun setThemeMode(mode: ThemeMode) {
-        prefs.edit().putString(KEY_THEME, mode.key).apply()
+        prefs.edit { putString(KEY_THEME, mode.key) }
         _themeMode.value = mode
         applyThemeMode(mode)
     }
 
     fun setUserName(name: String) {
         val value = name.trim().take(MAX_NAME_LENGTH)
-        prefs.edit().putString(KEY_USER_NAME, value).apply()
+        prefs.edit { putString(KEY_USER_NAME, value) }
         _userName.value = value
     }
 
