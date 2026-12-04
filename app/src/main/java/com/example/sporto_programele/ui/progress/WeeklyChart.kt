@@ -72,7 +72,7 @@ fun WeeklyChartCard(weeks: List<WeekStats>, modifier: Modifier = Modifier) {
 
     val primary = MaterialTheme.colorScheme.primary
     val muted = MaterialTheme.colorScheme.primary.copy(alpha = 0.35f)
-    val track = MaterialTheme.colorScheme.surfaceVariant
+    val baseline = MaterialTheme.colorScheme.outline
     val metricLabel = stringResource(if (metric == ChartMetric.Volume) R.string.chart_volume else R.string.chart_workouts)
     val chartDescription = stringResource(R.string.chart_description, metricLabel) + ": " +
         weeks.joinToString("; ") { w ->
@@ -123,23 +123,26 @@ fun WeeklyChartCard(weeks: List<WeekStats>, modifier: Modifier = Modifier) {
             val slot = size.width / weeks.size
             val barWidth = slot * 0.56f
             val radius = CornerRadius(6.dp.toPx(), 6.dp.toPx())
+            val baselineWidth = 1.dp.toPx()
+            val chartHeight = size.height - baselineWidth
+            // A zero week is only the baseline, so it never looks like a full bar.
+            drawLine(
+                color = baseline,
+                start = Offset(0f, size.height - baselineWidth / 2),
+                end = Offset(size.width, size.height - baselineWidth / 2),
+                strokeWidth = baselineWidth
+            )
             values.forEachIndexed { i, v ->
+                if (v <= 0f) return@forEachIndexed
                 val left = i * slot + (slot - barWidth) / 2
+                // Small weeks stay visible: at least the corner radius high.
+                val h = ((v / max) * chartHeight).coerceAtLeast(radius.y * 2) * growth.value
                 drawRoundRect(
-                    color = track,
-                    topLeft = Offset(left, 0f),
-                    size = Size(barWidth, size.height),
+                    color = if (i == selected) primary else muted,
+                    topLeft = Offset(left, chartHeight - h),
+                    size = Size(barWidth, h),
                     cornerRadius = radius
                 )
-                val h = (v / max) * size.height * growth.value
-                if (h > 0f) {
-                    drawRoundRect(
-                        color = if (i == selected) primary else muted,
-                        topLeft = Offset(left, size.height - h),
-                        size = Size(barWidth, h),
-                        cornerRadius = radius
-                    )
-                }
             }
         }
         Spacer(Modifier.height(Spacing.xs))
