@@ -21,7 +21,7 @@ import androidx.compose.ui.tooling.preview.Preview
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
 import com.example.sporto_programele.R
-import com.example.sporto_programele.ui.theme.Sporto_ProgrameleTheme
+import com.example.sporto_programele.ui.theme.GymTrackerTheme
 
 @Composable
 fun KontaktaiScreen() {
@@ -159,11 +159,11 @@ private fun KontaktaiForma(
 @Preview(name = "Vertikaliai", showBackground = true, widthDp = 360, heightDp = 760)
 @Composable
 fun KontaktaiScreenPreview() {
-    Sporto_ProgrameleTheme { KontaktaiScreen() }
+    GymTrackerTheme { KontaktaiScreen() }
 }
 
 @Preview(name = "Horizontaliai", showBackground = true, widthDp = 760, heightDp = 360)
 @Composable
 fun KontaktaiScreenHorizontalPreview() {
-    Sporto_ProgrameleTheme { KontaktaiScreen() }
+    GymTrackerTheme { KontaktaiScreen() }
 }

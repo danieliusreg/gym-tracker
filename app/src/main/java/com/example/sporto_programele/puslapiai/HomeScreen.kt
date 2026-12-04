@@ -14,7 +14,7 @@ import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.tooling.preview.Preview
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
-import com.example.sporto_programele.ui.theme.Sporto_ProgrameleTheme
+import com.example.sporto_programele.ui.theme.GymTrackerTheme
 
 @Composable
 fun HomeScreen(
@@ -197,7 +197,7 @@ fun ProgresoKortele(
 @Preview(showBackground = true)
 @Composable
 fun HomeScreenPreview() {
-    Sporto_ProgrameleTheme {
+    GymTrackerTheme {
         HomeScreen(
             atliktosTreniruotes = 2,
             savaitesTikslas = 5,

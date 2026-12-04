@@ -18,7 +18,7 @@ import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
 import com.example.sporto_programele.R
 import com.example.sporto_programele.modeliai.Workout
-import com.example.sporto_programele.ui.theme.Sporto_ProgrameleTheme
+import com.example.sporto_programele.ui.theme.GymTrackerTheme
 
 @Composable
 fun ProgressScreen(
@@ -300,7 +300,7 @@ fun TreniruotesIstorijosKortele(
 @Preview(showBackground = true)
 @Composable
 fun ProgressScreenPreview() {
-    Sporto_ProgrameleTheme {
+    GymTrackerTheme {
         ProgressScreen(
             atliktosTreniruotes = 2,
             savaitesTikslas = 5,

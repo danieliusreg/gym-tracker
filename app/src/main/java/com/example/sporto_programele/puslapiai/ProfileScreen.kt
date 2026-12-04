@@ -37,7 +37,7 @@ import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
 import androidx.core.os.LocaleListCompat
 import com.example.sporto_programele.R
-import com.example.sporto_programele.ui.theme.Sporto_ProgrameleTheme
+import com.example.sporto_programele.ui.theme.GymTrackerTheme
 import org.json.JSONArray
 import org.json.JSONObject
 
@@ -505,7 +505,7 @@ private fun KalbosKortele() {
 @Preview(name = "Vertikaliai", showBackground = true, widthDp = 360, heightDp = 760)
 @Composable
 fun ProfileScreenPreview() {
-    Sporto_ProgrameleTheme {
+    GymTrackerTheme {
         ProfileScreen(savaitesTikslas = 5, pakeistiTiksla = {})
     }
 }
@@ -513,7 +513,7 @@ fun ProfileScreenPreview() {
 @Preview(name = "Horizontaliai", showBackground = true, widthDp = 760, heightDp = 660)
 @Composable
 fun ProfileScreenHorizontalPreview() {
-    Sporto_ProgrameleTheme {
+    GymTrackerTheme {
         ProfileScreen(savaitesTikslas = 5, pakeistiTiksla = {})
     }
 }

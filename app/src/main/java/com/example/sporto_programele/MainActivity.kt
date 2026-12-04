@@ -11,7 +11,7 @@ import androidx.compose.ui.Modifier
 import androidx.compose.ui.res.stringResource
 import com.example.sporto_programele.puslapiai.HomeScreen
 import com.example.sporto_programele.puslapiai.WorkoutScreen
-import com.example.sporto_programele.ui.theme.Sporto_ProgrameleTheme
+import com.example.sporto_programele.ui.theme.GymTrackerTheme
 import androidx.compose.material3.Text
 import androidx.compose.material3.TopAppBar
 import androidx.compose.material3.ExperimentalMaterial3Api
@@ -47,7 +47,7 @@ class MainActivity : AppCompatActivity() {
         enableEdgeToEdge()
 
         setContent {
-            Sporto_ProgrameleTheme {
+            GymTrackerTheme {
                 SportoProgrameleApp()
             }
         }

@@ -16,7 +16,7 @@ import androidx.compose.ui.tooling.preview.Preview
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
 import com.example.sporto_programele.modeliai.Exercise
-import com.example.sporto_programele.ui.theme.Sporto_ProgrameleTheme
+import com.example.sporto_programele.ui.theme.GymTrackerTheme
 
 fun skaiciuotiApimti(
     svoris: Int,
@@ -326,7 +326,7 @@ fun PratimuSarasas(
 @Preview(showBackground = true)
 @Composable
 fun WorkoutScreenPreview() {
-    Sporto_ProgrameleTheme {
+    GymTrackerTheme {
         WorkoutScreen(
             baigtiTreniruote = {}
         )
