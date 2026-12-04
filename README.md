@@ -58,6 +58,7 @@ app/src/main/java/com/example/sporto_programele/
 - Graphite dark theme and light-grey light theme with one green accent: `#34D27A` in dark, `#15803D` in light (both pass WCAG AA).
 - Flat surfaces with hairline borders instead of shadows, 12 dp corners, a 4 dp spacing grid, and one type scale with tabular figures for numbers.
 - Dynamic colour is off, so the app looks the same on every device.
+- Launcher icon: a green dumbbell on graphite, as an adaptive icon with a monochrome layer for Android 13+ themed icons.
 - Icons are [Material Symbols](https://fonts.google.com/icons) (Apache License 2.0), converted to vector drawables.
 
 ## Running
@@ -75,7 +76,7 @@ From the command line:
 
 ## Tests
 
-- **Unit tests (JVM)**: volume of completed sets; Monday-based weeks, including the daylight-saving change; week streak; weight and reps parsing and input filters; number formatting; "last time" values.
+- **Unit tests (JVM)**: volume of completed sets; Monday-based weeks, including the daylight-saving change; chart date labels; week streak; weight and reps parsing and input filters; number formatting; "last time" values.
 - **Instrumented tests**: Room repository behaviour (only one active workout, set copying, finishing, undo, cascade delete); data surviving a reopened database; persisted settings; reading portfolio data saved by version 1.1. These use separate database and preferences files, so running them never touches real app data.
 
 ## Upgrading from 1.1
