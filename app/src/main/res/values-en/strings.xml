@@ -1,83 +1,213 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="app_name">Gym Tracker</string>
-    <string name="author">Author</string>
+    <!-- Navigation -->
+    <string name="nav_home">Home</string>
+    <string name="nav_workout">Workout</string>
+    <string name="nav_progress">Progress</string>
+    <string name="nav_profile">Profile</string>
+    <string name="back">Back</string>
+    <string name="more_options">More options</string>
+
+    <!-- Common -->
     <string name="ok">OK</string>
-    <string name="author_group">Group: MKDf-23/2</string>
-    <string name="business_card">Business Card</string>
-    <string name="hello">Hello, Danielius!</string>
-    <string name="profile">Profile</string>
-    <string name="workout">Workout</string>
-    <string name="ready_to_workout">Ready to work out?</string>
-    <string name="start_new_workout">Start a new workout</string>
-    <string name="weekly_progress">Weekly Progress</string>
-    <string name="done_of_goal">%1$d of %2$d workouts</string>
-    <string name="view_progress">View Progress</string>
-    <string name="my_progress">My Progress</string>
-    <string name="statistics">Statistics</string>
-    <string name="completed_workouts">Completed workouts: %1$d</string>
-    <string name="workout_history">Workout History</string>
-    <string name="workout_number">Workout %1$d</string>
-    <string name="exercises_count">Exercises: %1$d</string>
-    <string name="total_volume">Total volume: %1$d kg</string>
-    <string name="exercises">Exercises:</string>
-    <string name="completed">Completed ✓</string>
-    <string name="not_completed">Not completed</string>
-    <string name="add_completed_exercise">Add a completed exercise</string>
-    <string name="exercise_name">Name</string>
-    <string name="weight_kg">Weight (kg)</string>
-    <string name="repetitions">Repetitions</string>
-    <string name="sets">Sets</string>
-    <string name="add_exercise">Add Exercise</string>
-    <string name="added_exercises">Added Exercises</string>
-    <string name="finish_workout">Finish Workout</string>
-    <string name="exercise_volume">Workout volume: %1$d kg</string>
-    <string name="invalid_exercise">Enter valid data in all fields</string>
-    <string name="weekly_workout_goal">Weekly Workout Goal</string>
-    <string name="workouts_per_week">%1$d workouts per week</string>
-    <string name="my_portfolio">My Portfolio</string>
-    <string name="project_name">Project Name</string>
-    <string name="project_description">Description</string>
-    <string name="project_link">Project Link (optional)</string>
-    <string name="add_project">Add Project</string>
-    <string name="saved_projects">Saved Projects</string>
-    <string name="no_projects">No projects yet</string>
-    <string name="open">Open</string>
+    <string name="cancel">Cancel</string>
+    <string name="undo">Undo</string>
+    <string name="save">Save</string>
     <string name="delete">Delete</string>
-    <string name="project_error">Enter a name, description and valid links (https for images)</string>
-    <string name="my_business_card">My Business Card</string>
-    <string name="multimedia_student">Multimedia Design Student</string>
-    <string name="contacts">Contacts</string>
-    <string name="email_address">Email: %1$s</string>
+    <string name="open">Open</string>
+    <string name="kg">kg</string>
+    <string name="unit_kg">%1$s kg</string>
+    <string name="minutes_short">%1$d min</string>
+    <string name="link_open_error">Couldn\'t open the link</string>
+
+    <!-- Home -->
+    <string name="greeting_name">Hi, %1$s</string>
+    <string name="greeting">Hi there</string>
+    <string name="this_week">This week</string>
+    <string name="week_progress_of">of %1$d</string>
+    <string name="goal_reached">Weekly goal reached</string>
+    <string name="goal_remaining">%1$d to go</string>
+    <string name="start_workout">Start workout</string>
+    <string name="continue_workout">Resume</string>
+    <string name="workout_in_progress">Workout in progress</string>
+    <string name="last_workout">Last workout</string>
+    <string name="stat_week_volume">Volume this week</string>
+    <string name="stat_total_workouts">Total workouts</string>
+    <string name="stat_streak">Week streak</string>
+    <string name="home_empty_title">No workouts yet</string>
+    <string name="home_empty_body">Start your first workout – your weekly progress and last session summary will show up here.</string>
+    <string name="workout_saved">Workout saved</string>
+    <string name="see_all">See all</string>
+
+    <!-- Workout -->
+    <string name="workout_title">Workout</string>
+    <string name="workout_start_title">Ready to train?</string>
+    <string name="workout_start_body">Add exercises, tick off completed sets and volume is calculated for you. Everything is saved as you go.</string>
+    <string name="finish">Finish</string>
+    <string name="elapsed_time">Duration</string>
+    <string name="volume">Volume</string>
+    <string name="sets">Sets</string>
+    <string name="add_exercise">Add exercise</string>
+    <string name="add_set_description">Add set</string>
+    <string name="discard_workout">Discard workout</string>
+    <string name="column_set">Set</string>
+    <string name="column_kg">kg</string>
+    <string name="column_reps">Reps</string>
+    <string name="set_number">Set %1$d</string>
+    <string name="mark_set_done">Mark set %1$d as done</string>
+    <string name="mark_set_not_done">Unmark set %1$d</string>
+    <string name="delete_set">Delete set</string>
+    <string name="exercise_name">Exercise name</string>
+    <string name="exercise_name_hint">e.g. Squat</string>
+    <string name="recent_exercises">Recently used</string>
+    <string name="rename_exercise">Rename exercise</string>
+    <string name="remove_exercise">Remove exercise</string>
+    <string name="exercise_removed">Exercise removed</string>
+    <string name="previous_performance">Last time: %1$s</string>
+    <string name="workout_empty_exercises">Add your first exercise to start logging sets.</string>
+    <string name="finish_workout_title">Finish workout?</string>
+    <string name="finish_workout_summary">%1$s · %2$s · %3$s kg</string>
+    <string name="finish_nothing_title">No completed sets</string>
+    <string name="finish_nothing_body">Mark at least one set as done (✓) to finish the workout.</string>
+    <string name="discard_workout_title">Discard workout?</string>
+    <string name="discard_workout_body">All exercises and sets from this workout will be deleted. This can\'t be undone.</string>
+    <string name="discard">Discard</string>
+    <string name="keep_training">Keep training</string>
+    <string name="error_name_required">Enter an exercise name</string>
+    <string name="error_set_values">Enter weight and reps</string>
+    <string name="error_weight_invalid">Invalid weight</string>
+    <string name="error_weight_too_large">Weight can\'t exceed 1000 kg</string>
+    <string name="error_weight_decimals">Use at most 2 decimals</string>
+    <string name="error_reps_invalid">Reps must be a whole number</string>
+    <string name="error_reps_too_small">At least 1 rep</string>
+    <string name="error_reps_too_large">At most 999 reps</string>
+
+    <!-- Progress -->
+    <string name="progress_title">Progress</string>
+    <string name="last_8_weeks">Last 8 weeks</string>
+    <string name="chart_volume">Volume</string>
+    <string name="chart_workouts">Workouts</string>
+    <string name="chart_selected_week">Week of %1$s</string>
+    <string name="chart_description">Bar chart: %1$s over the last 8 weeks</string>
+    <string name="history">History</string>
+    <string name="history_empty_title">No history yet</string>
+    <string name="history_empty_body">Finished workouts appear here, with their exercises, sets and volume.</string>
+    <string name="total_volume">Total volume</string>
+    <string name="duration">Duration</string>
+    <string name="delete_workout">Delete workout</string>
+    <string name="delete_workout_title">Delete workout?</string>
+    <string name="delete_workout_body">The workout will be removed from your history and statistics.</string>
+    <string name="workout_deleted">Workout deleted</string>
+    <string name="set_line">%1$s kg × %2$d</string>
+    <string name="workout_not_found">Workout not found</string>
+
+    <!-- Profile -->
+    <string name="profile_title">Profile</string>
+    <string name="profile_photo">Profile photo</string>
+    <string name="take_photo">Take photo</string>
+    <string name="change_photo">Change photo</string>
+    <string name="delete_photo">Delete photo</string>
+    <string name="photo_save_error">Couldn\'t save the photo</string>
+    <string name="photo_delete_error">Couldn\'t delete the photo</string>
+    <string name="camera_unavailable">Couldn\'t open the camera</string>
+    <string name="your_name_label">Name</string>
+    <string name="name_not_set">No name set</string>
+    <string name="edit_name">Edit name</string>
+    <string name="weekly_goal">Weekly goal</string>
+    <string name="decrease_goal">Decrease goal</string>
+    <string name="increase_goal">Increase goal</string>
+    <string name="settings">Settings</string>
+    <string name="theme">Theme</string>
+    <string name="theme_system">System</string>
+    <string name="theme_light">Light</string>
+    <string name="theme_dark">Dark</string>
+    <string name="language">Language</string>
+    <string name="about_section">About</string>
+    <string name="business_card">Business card</string>
+    <string name="portfolio">Portfolio</string>
+    <string name="contacts">Contact</string>
+    <string name="privacy_policy">Privacy policy</string>
+    <string name="about_app">About the app</string>
+    <string name="version">Version %1$s</string>
+
+    <!-- About -->
+    <string name="about_description">Gym Tracker is a simple workout logger. All data stays on your phone: no accounts, servers or ads.</string>
+    <string name="author">Author</string>
+    <string name="author_group">Group: MKDf-23/2</string>
+    <string name="author_university">Vilnius Gediminas Technical University</string>
+    <string name="built_with">Built with Kotlin and Jetpack Compose</string>
+
+    <!-- Business card -->
+    <string name="my_business_card">Business card</string>
+    <string name="multimedia_student">Multimedia design student</string>
+    <string name="email">Email</string>
     <string name="view_cv">View CV</string>
-    <string name="contact_me">Contact Me</string>
-    <string name="contact_intro">Questions about Gym Tracker? Get in touch!</string>
-    <string name="your_name">Your Name</string>
-    <string name="your_email">Your Email</string>
-    <string name="your_question">Your Question</string>
-    <string name="open_email">Open Email App</string>
-    <string name="invalid_contact">Please complete all fields correctly</string>
+    <string name="portfolio_website">Portfolio website</string>
+    <string name="contact_me">Contact me</string>
+
+    <!-- Contacts -->
+    <string name="contact_title">Get in touch</string>
+    <string name="contact_intro">Questions or ideas about Gym Tracker? Fill in the form and your email app will open with the message ready.</string>
+    <string name="your_name">Your name</string>
+    <string name="your_email">Your email</string>
+    <string name="your_question">Question</string>
+    <string name="open_email">Open email</string>
+    <string name="error_required">Required</string>
+    <string name="error_email">Invalid email address</string>
     <string name="no_email_app">No email app found</string>
     <string name="email_subject">Question about Gym Tracker</string>
     <string name="email_name_line">Name: %1$s</string>
     <string name="email_sender_line">Email: %1$s</string>
     <string name="email_question_line">Question:</string>
-    <string name="language">App Language</string>
-    <string name="lithuanian">Lietuvių</string>
-    <string name="english">English</string>
 
-    <!-- Profilio kamera -->
-    <string name="profile_photo">Profile Photo</string>
-    <string name="take_photo">Take Photo</string>
-    <string name="delete_photo">Delete Photo</string>
-    <string name="photo_save_error">Could not save the photo</string>
-    <string name="photo_delete_error">Could not delete the photo</string>
-    <string name="camera_unavailable">Could not open the camera</string>
-
-    <!-- Portfolio paveikslėliai (Coil) -->
-    <string name="project_image_link">Image URL (optional)</string>
+    <!-- Portfolio -->
+    <string name="portfolio_intro">Projects you have saved in the app. The full portfolio is on the website.</string>
+    <string name="saved_projects">Saved projects</string>
+    <string name="no_projects">No projects yet</string>
+    <string name="add_project">Add project</string>
+    <string name="project_name">Project name</string>
+    <string name="project_description">Description</string>
+    <string name="project_link">Project link (optional)</string>
+    <string name="project_image_link">Image link (optional, https)</string>
+    <string name="error_link">Link must start with http:// or https://</string>
+    <string name="error_image_link">Image link must start with https://</string>
+    <string name="delete_project_title">Delete project?</string>
     <string name="project_image">Project image</string>
-    <string name="image_load_error">Could not load the image</string>
-    <string name="retry_image">Try Again</string>
-    <string name="image_preview_placeholder">Image will appear on the device</string>
+    <string name="image_load_error">Couldn\'t load the image</string>
+    <string name="retry_image">Try again</string>
+
+    <string-array name="weekday_short">
+        <item>Mo</item>
+        <item>Tu</item>
+        <item>We</item>
+        <item>Th</item>
+        <item>Fr</item>
+        <item>Sa</item>
+        <item>Su</item>
+    </string-array>
+
+    <plurals name="workouts_count">
+        <item quantity="one">%d workout</item>
+        <item quantity="other">%d workouts</item>
+    </plurals>
+    <plurals name="exercises_count">
+        <item quantity="one">%d exercise</item>
+        <item quantity="other">%d exercises</item>
+    </plurals>
+    <plurals name="sets_count">
+        <item quantity="one">%d set</item>
+        <item quantity="other">%d sets</item>
+    </plurals>
+    <plurals name="weeks_count">
+        <item quantity="one">%d week</item>
+        <item quantity="other">%d weeks</item>
+    </plurals>
+    <plurals name="workouts_per_week">
+        <item quantity="one">%d workout per week</item>
+        <item quantity="other">%d workouts per week</item>
+    </plurals>
+    <plurals name="incomplete_sets_warning">
+        <item quantity="one">%d unchecked set won\'t be saved.</item>
+        <item quantity="other">%d unchecked sets won\'t be saved.</item>
+    </plurals>
 </resources>

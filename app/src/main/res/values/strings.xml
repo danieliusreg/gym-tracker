@@ -1,83 +1,229 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="app_name">Gym Tracker</string>
-    <string name="author">Autorius</string>
+    <string name="app_name" translatable="false">Gym Tracker</string>
+
+    <!-- Navigation -->
+    <string name="nav_home">Pradžia</string>
+    <string name="nav_workout">Treniruotė</string>
+    <string name="nav_progress">Progresas</string>
+    <string name="nav_profile">Profilis</string>
+    <string name="back">Atgal</string>
+    <string name="more_options">Daugiau veiksmų</string>
+
+    <!-- Common -->
     <string name="ok">Gerai</string>
-    <string name="author_group">Grupė: MKDf-23/2</string>
-    <string name="business_card">Vizitinė kortelė</string>
-    <string name="hello">Sveikas, Danieliau!</string>
-    <string name="profile">Profilis</string>
-    <string name="workout">Treniruotė</string>
-    <string name="ready_to_workout">Pasiruošęs sportuoti?</string>
-    <string name="start_new_workout">Pradėti naują treniruotę</string>
-    <string name="weekly_progress">Savaitės progresas</string>
-    <string name="done_of_goal">%1$d iš %2$d treniruočių</string>
-    <string name="view_progress">Peržiūrėti progresą</string>
-    <string name="my_progress">Mano progresas</string>
-    <string name="statistics">Statistika</string>
-    <string name="completed_workouts">Atliktos treniruotės: %1$d</string>
-    <string name="workout_history">Treniruočių istorija</string>
-    <string name="workout_number">Treniruotė %1$d</string>
-    <string name="exercises_count">Pratimų: %1$d</string>
-    <string name="total_volume">Bendra apimtis: %1$d kg</string>
-    <string name="exercises">Pratimai:</string>
-    <string name="completed">Atliktas ✓</string>
-    <string name="not_completed">Neatliktas</string>
-    <string name="add_completed_exercise">Pridėk atliktą pratimą</string>
-    <string name="exercise_name">Pavadinimas</string>
-    <string name="weight_kg">Svoris (kg)</string>
-    <string name="repetitions">Pakartojimai</string>
+    <string name="cancel">Atšaukti</string>
+    <string name="undo">Atšaukti</string>
+    <string name="save">Išsaugoti</string>
+    <string name="delete">Ištrinti</string>
+    <string name="open">Atidaryti</string>
+    <string name="kg">kg</string>
+    <string name="unit_kg">%1$s kg</string>
+    <string name="minutes_short">%1$d min</string>
+    <string name="link_open_error">Nepavyko atidaryti nuorodos</string>
+
+    <!-- Home -->
+    <string name="greeting_name">Labas, %1$s</string>
+    <string name="greeting">Labas!</string>
+    <string name="this_week">Ši savaitė</string>
+    <string name="week_progress_of">iš %1$d</string>
+    <string name="goal_reached">Savaitės tikslas pasiektas</string>
+    <string name="goal_remaining">Iki tikslo liko: %1$d</string>
+    <string name="start_workout">Pradėti treniruotę</string>
+    <string name="continue_workout">Tęsti</string>
+    <string name="workout_in_progress">Treniruotė vyksta</string>
+    <string name="last_workout">Paskutinė treniruotė</string>
+    <string name="stat_week_volume">Apimtis šią savaitę</string>
+    <string name="stat_total_workouts">Iš viso treniruočių</string>
+    <string name="stat_streak">Savaičių serija</string>
+    <string name="home_empty_title">Dar nėra treniruočių</string>
+    <string name="home_empty_body">Pradėk pirmą treniruotę – čia matysi savaitės progresą ir paskutinės treniruotės santrauką.</string>
+    <string name="workout_saved">Treniruotė išsaugota</string>
+    <string name="see_all">Visos</string>
+
+    <!-- Workout -->
+    <string name="workout_title">Treniruotė</string>
+    <string name="workout_start_title">Pasiruošęs treniruotei?</string>
+    <string name="workout_start_body">Pridėk pratimus, žymėk atliktas serijas, o apimtis bus suskaičiuota automatiškai. Viskas išsaugoma iš karto.</string>
+    <string name="finish">Baigti</string>
+    <string name="elapsed_time">Trukmė</string>
+    <string name="volume">Apimtis</string>
     <string name="sets">Serijos</string>
     <string name="add_exercise">Pridėti pratimą</string>
-    <string name="added_exercises">Pridėti pratimai</string>
-    <string name="finish_workout">Baigti treniruotę</string>
-    <string name="exercise_volume">Treniruotės apimtis: %1$d kg</string>
-    <string name="invalid_exercise">Įveskite visus duomenis teisingai</string>
-    <string name="weekly_workout_goal">Savaitės treniruočių tikslas</string>
-    <string name="workouts_per_week">%1$d treniruotės per savaitę</string>
-    <string name="my_portfolio">Mano portfolio</string>
-    <string name="project_name">Projekto pavadinimas</string>
-    <string name="project_description">Aprašymas</string>
-    <string name="project_link">Projekto nuoroda (nebūtina)</string>
-    <string name="add_project">Pridėti projektą</string>
-    <string name="saved_projects">Išsaugoti projektai</string>
-    <string name="no_projects">Projektų dar nėra</string>
-    <string name="open">Atidaryti</string>
-    <string name="delete">Trinti</string>
-    <string name="project_error">Įveskite pavadinimą, aprašymą ir teisingas nuorodas (paveikslėliui – https)</string>
-    <string name="my_business_card">Mano vizitinė kortelė</string>
-    <string name="multimedia_student">Multimedijos dizaino studentas</string>
+    <string name="add_set_description">Pridėti seriją</string>
+    <string name="discard_workout">Atmesti treniruotę</string>
+    <string name="column_set">Serija</string>
+    <string name="column_kg">kg</string>
+    <string name="column_reps">Pakart.</string>
+    <string name="set_number">Serija %1$d</string>
+    <string name="mark_set_done">Pažymėti seriją %1$d kaip atliktą</string>
+    <string name="mark_set_not_done">Atžymėti seriją %1$d</string>
+    <string name="delete_set">Ištrinti seriją</string>
+    <string name="exercise_name">Pratimo pavadinimas</string>
+    <string name="exercise_name_hint">pvz., Pritūpimai</string>
+    <string name="recent_exercises">Anksčiau naudoti</string>
+    <string name="rename_exercise">Pervadinti pratimą</string>
+    <string name="remove_exercise">Pašalinti pratimą</string>
+    <string name="exercise_removed">Pratimas pašalintas</string>
+    <string name="previous_performance">Praėjusį kartą: %1$s</string>
+    <string name="workout_empty_exercises">Pridėk pirmą pratimą, kad pradėtum registruoti serijas.</string>
+    <string name="finish_workout_title">Baigti treniruotę?</string>
+    <string name="finish_workout_summary">%1$s · %2$s · %3$s kg</string>
+    <string name="finish_nothing_title">Nėra atliktų serijų</string>
+    <string name="finish_nothing_body">Pažymėk bent vieną seriją kaip atliktą (✓), kad galėtum baigti treniruotę.</string>
+    <string name="discard_workout_title">Atmesti treniruotę?</string>
+    <string name="discard_workout_body">Visi šios treniruotės pratimai ir serijos bus ištrinti. Šio veiksmo atšaukti negalėsi.</string>
+    <string name="discard">Atmesti</string>
+    <string name="keep_training">Tęsti treniruotę</string>
+    <string name="error_name_required">Įvesk pratimo pavadinimą</string>
+    <string name="error_set_values">Įvesk svorį ir pakartojimus</string>
+    <string name="error_weight_invalid">Neteisingas svoris</string>
+    <string name="error_weight_too_large">Svoris negali viršyti 1000 kg</string>
+    <string name="error_weight_decimals">Daugiausia 2 skaitmenys po kablelio</string>
+    <string name="error_reps_invalid">Pakartojimai – sveikasis skaičius</string>
+    <string name="error_reps_too_small">Bent 1 pakartojimas</string>
+    <string name="error_reps_too_large">Daugiausia 999 pakartojimai</string>
+
+    <!-- Progress -->
+    <string name="progress_title">Progresas</string>
+    <string name="last_8_weeks">Paskutinės 8 savaitės</string>
+    <string name="chart_volume">Apimtis</string>
+    <string name="chart_workouts">Treniruotės</string>
+    <string name="chart_selected_week">Savaitė nuo %1$s</string>
+    <string name="chart_description">Stulpelinė diagrama: %1$s per paskutines 8 savaites</string>
+    <string name="history">Istorija</string>
+    <string name="history_empty_title">Istorija tuščia</string>
+    <string name="history_empty_body">Baigtos treniruotės atsiras čia. Galėsi peržiūrėti pratimus, serijas ir apimtį.</string>
+    <string name="total_volume">Bendra apimtis</string>
+    <string name="duration">Trukmė</string>
+    <string name="delete_workout">Ištrinti treniruotę</string>
+    <string name="delete_workout_title">Ištrinti treniruotę?</string>
+    <string name="delete_workout_body">Treniruotė bus pašalinta iš istorijos ir statistikos.</string>
+    <string name="workout_deleted">Treniruotė ištrinta</string>
+    <string name="set_line">%1$s kg × %2$d</string>
+    <string name="workout_not_found">Treniruotė nerasta</string>
+
+    <!-- Profile -->
+    <string name="profile_title">Profilis</string>
+    <string name="profile_photo">Profilio nuotrauka</string>
+    <string name="take_photo">Nufotografuoti</string>
+    <string name="change_photo">Keisti nuotrauką</string>
+    <string name="delete_photo">Ištrinti nuotrauką</string>
+    <string name="photo_save_error">Nepavyko išsaugoti nuotraukos</string>
+    <string name="photo_delete_error">Nepavyko ištrinti nuotraukos</string>
+    <string name="camera_unavailable">Nepavyko atidaryti kameros</string>
+    <string name="your_name_label">Vardas</string>
+    <string name="name_not_set">Vardas nenurodytas</string>
+    <string name="edit_name">Keisti vardą</string>
+    <string name="weekly_goal">Savaitės tikslas</string>
+    <string name="decrease_goal">Mažinti tikslą</string>
+    <string name="increase_goal">Didinti tikslą</string>
+    <string name="settings">Nustatymai</string>
+    <string name="theme">Tema</string>
+    <string name="theme_system">Sistemos</string>
+    <string name="theme_light">Šviesi</string>
+    <string name="theme_dark">Tamsi</string>
+    <string name="language">Kalba</string>
+    <string name="lithuanian" translatable="false">Lietuvių</string>
+    <string name="english" translatable="false">English</string>
+    <string name="about_section">Apie</string>
+    <string name="business_card">Vizitinė kortelė</string>
+    <string name="portfolio">Portfolio</string>
     <string name="contacts">Kontaktai</string>
-    <string name="email_address">El. paštas: %1$s</string>
+    <string name="privacy_policy">Privatumo politika</string>
+    <string name="about_app">Apie programėlę</string>
+    <string name="version">Versija %1$s</string>
+
+    <!-- About -->
+    <string name="about_description">Gym Tracker – paprasta treniruočių registravimo programėlė. Visi duomenys saugomi tik tavo telefone: nėra paskyrų, serverių ar reklamų.</string>
+    <string name="author">Autorius</string>
+    <string name="author_group">Grupė: MKDf-23/2</string>
+    <string name="author_university">Vilniaus Gedimino technikos universitetas</string>
+    <string name="built_with">Sukurta naudojant Kotlin ir Jetpack Compose</string>
+
+    <!-- Business card -->
+    <string name="my_business_card">Vizitinė kortelė</string>
+    <string name="multimedia_student">Multimedijos dizaino studentas</string>
+    <string name="email">El. paštas</string>
     <string name="view_cv">Peržiūrėti CV</string>
-    <string name="contact_me">Susisiekti su manimi</string>
-    <string name="contact_intro">Turite klausimų apie Gym Tracker? Parašykite!</string>
-    <string name="your_name">Jūsų vardas</string>
-    <string name="your_email">Jūsų el. paštas</string>
-    <string name="your_question">Jūsų klausimas</string>
+    <string name="portfolio_website">Portfolio svetainė</string>
+    <string name="contact_me">Susisiekti</string>
+
+    <!-- Contacts -->
+    <string name="contact_title">Susisiekti su manimi</string>
+    <string name="contact_intro">Turi klausimų ar pasiūlymų apie Gym Tracker? Užpildyk formą – bus atidaryta tavo el. pašto programėlė su paruoštu laišku.</string>
+    <string name="your_name">Tavo vardas</string>
+    <string name="your_email">Tavo el. paštas</string>
+    <string name="your_question">Klausimas</string>
     <string name="open_email">Atidaryti el. paštą</string>
-    <string name="invalid_contact">Užpildykite visus laukus teisingai</string>
+    <string name="error_required">Privalomas laukas</string>
+    <string name="error_email">Neteisingas el. pašto adresas</string>
     <string name="no_email_app">Nerasta el. pašto programėlė</string>
     <string name="email_subject">Klausimas apie Gym Tracker</string>
     <string name="email_name_line">Vardas: %1$s</string>
     <string name="email_sender_line">El. paštas: %1$s</string>
     <string name="email_question_line">Klausimas:</string>
-    <string name="language">Programėlės kalba</string>
-    <string name="lithuanian">Lietuvių</string>
-    <string name="english">English</string>
 
-    <!-- Profilio kamera -->
-    <string name="profile_photo">Profilio nuotrauka</string>
-    <string name="take_photo">Nufotografuoti</string>
-    <string name="delete_photo">Ištrinti nuotrauką</string>
-    <string name="photo_save_error">Nepavyko išsaugoti nuotraukos</string>
-    <string name="photo_delete_error">Nepavyko ištrinti nuotraukos</string>
-    <string name="camera_unavailable">Nepavyko atidaryti kameros</string>
-
-    <!-- Portfolio paveikslėliai (Coil) -->
-    <string name="project_image_link">Paveikslėlio nuoroda (nebūtina)</string>
+    <!-- Portfolio -->
+    <string name="portfolio_intro">Projektai, kuriuos išsaugojai programėlėje. Pilną portfolio rasi svetainėje.</string>
+    <string name="saved_projects">Išsaugoti projektai</string>
+    <string name="no_projects">Projektų dar nėra</string>
+    <string name="add_project">Pridėti projektą</string>
+    <string name="project_name">Projekto pavadinimas</string>
+    <string name="project_description">Aprašymas</string>
+    <string name="project_link">Projekto nuoroda (nebūtina)</string>
+    <string name="project_image_link">Paveikslėlio nuoroda (nebūtina, https)</string>
+    <string name="error_link">Nuoroda turi prasidėti http:// arba https://</string>
+    <string name="error_image_link">Paveikslėlio nuoroda turi prasidėti https://</string>
+    <string name="delete_project_title">Ištrinti projektą?</string>
     <string name="project_image">Projekto paveikslėlis</string>
     <string name="image_load_error">Nepavyko įkelti paveikslėlio</string>
     <string name="retry_image">Bandyti dar kartą</string>
-    <string name="image_preview_placeholder">Paveikslėlis bus matomas telefone</string>
+
+    <string-array name="weekday_short">
+        <item>Pr</item>
+        <item>An</item>
+        <item>Tr</item>
+        <item>Kt</item>
+        <item>Pn</item>
+        <item>Št</item>
+        <item>Sk</item>
+    </string-array>
+
+    <plurals name="workouts_count">
+        <item quantity="one">%d treniruotė</item>
+        <item quantity="few">%d treniruotės</item>
+        <item quantity="many">%d treniruotės</item>
+        <item quantity="other">%d treniruočių</item>
+    </plurals>
+    <plurals name="exercises_count">
+        <item quantity="one">%d pratimas</item>
+        <item quantity="few">%d pratimai</item>
+        <item quantity="many">%d pratimo</item>
+        <item quantity="other">%d pratimų</item>
+    </plurals>
+    <plurals name="sets_count">
+        <item quantity="one">%d serija</item>
+        <item quantity="few">%d serijos</item>
+        <item quantity="many">%d serijos</item>
+        <item quantity="other">%d serijų</item>
+    </plurals>
+    <plurals name="weeks_count">
+        <item quantity="one">%d savaitė</item>
+        <item quantity="few">%d savaitės</item>
+        <item quantity="many">%d savaitės</item>
+        <item quantity="other">%d savaičių</item>
+    </plurals>
+    <plurals name="workouts_per_week">
+        <item quantity="one">%d treniruotė per savaitę</item>
+        <item quantity="few">%d treniruotės per savaitę</item>
+        <item quantity="many">%d treniruotės per savaitę</item>
+        <item quantity="other">%d treniruočių per savaitę</item>
+    </plurals>
+    <plurals name="incomplete_sets_warning">
+        <item quantity="one">%d nepažymėta serija nebus išsaugota.</item>
+        <item quantity="few">%d nepažymėtos serijos nebus išsaugotos.</item>
+        <item quantity="many">%d nepažymėtos serijos nebus išsaugotos.</item>
+        <item quantity="other">%d nepažymėtų serijų nebus išsaugota.</item>
+    </plurals>
 </resources>
