@@ -3,13 +3,21 @@
 A focused, offline workout logger for Android, built with Kotlin and Jetpack Compose.
 It started as a university coursework project (Vilnius Tech, group MKDf-23/2). Version 2.0 is a redesign aimed at everyday use: it fixes data loss, adds per-set logging and history, and reworks the interface.
 
-<p>
-  <img src="docs/screenshots/home-dark.png" width="230" alt="Home screen, dark theme">
-  <img src="docs/screenshots/workout-dark.png" width="230" alt="Active workout, dark theme">
-  <img src="docs/screenshots/progress-light.png" width="230" alt="Progress screen, light theme">
+## Screenshots
+
+<p align="center">
+  <img src="docs/screenshots/home-dark.png" width="170" alt="Home screen, dark theme">
+  <img src="docs/screenshots/workout-dark.png" width="170" alt="Active workout, dark theme">
+  <img src="docs/screenshots/progress-dark.png" width="170" alt="Progress screen, dark theme">
+  <img src="docs/screenshots/profile-dark.png" width="170" alt="Profile screen, dark theme">
 </p>
 
-<sub>Screenshots are rendered from Compose previews with sample data.</sub>
+<p align="center">
+  <img src="docs/screenshots/home-light.png" width="170" alt="Home screen, light theme">
+  <img src="docs/screenshots/progress-light.png" width="170" alt="Progress screen, light theme">
+</p>
+
+<sub>Actual app screenshots captured by the author during manual testing, with example workout data recorded at different stages. Additional Lithuanian screenshots are available in <a href="docs/screenshots/lt">the Lithuanian gallery</a>.</sub>
 
 ## Features
 
@@ -24,7 +32,7 @@ It started as a university coursework project (Vilnius Tech, group MKDf-23/2). V
 - **Layout**: bottom navigation on phones and a navigation rail in landscape or on wide screens. Content width is limited for readability.
 - **Accessibility**: 48 dp touch targets, content descriptions, WCAG AA text contrast in both themes, and proper Lithuanian plural forms.
 
-No account, server, sync or ads. All data stays on the device.
+No account, dedicated backend, cloud sync or ads. Workout data is stored locally. External portfolio images and links may require internet access; the contact form opens an external email app.
 
 ## Tech stack
 
@@ -76,6 +84,9 @@ From the command line:
 
 ## Tests
 
+- **Reported build results:** debug and release builds passed, 21 JVM unit tests passed, and lint reported zero errors in the development environment (with the Foojay resolver temporarily disabled locally, not in the committed project).
+- **Manual review:** the author ran the app on a phone and captured the screenshots above, demonstrating workout logging, history, both themes and both languages. Full device testing, including the 9 instrumented tests, has not yet been confirmed.
+
 - **Unit tests (JVM)**: volume of completed sets; Monday-based weeks, including the daylight-saving change; chart date labels; week streak; weight and reps parsing and input filters; number formatting; "last time" values.
 - **Instrumented tests**: Room repository behaviour (only one active workout, set copying, finishing, undo, cascade delete); data surviving a reopened database; persisted settings; reading portfolio data saved by version 1.1. These use separate database and preferences files, so running them never touches real app data.
 
@@ -85,7 +96,7 @@ The application ID, the portfolio storage key and the profile photo file are unc
 
 ## AI assistance
 
-The 2.0 redesign was developed with the help of an AI assistant (Claude by Anthropic): code analysis, architecture, implementation, tests and this README. Design direction, requirements and review are by the author. All changes went through a pull request for manual testing and approval.
+The 2.0 redesign was developed with the help of an AI assistant (Claude by Anthropic): code analysis, architecture, implementation, tests and this README. Design direction, requirements and review are by the author. Changes are submitted through a pull request for manual review and approval.
 
 ## Author
 
