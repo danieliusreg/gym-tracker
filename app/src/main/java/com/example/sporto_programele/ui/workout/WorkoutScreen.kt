@@ -17,6 +17,7 @@ import androidx.compose.foundation.lazy.LazyColumn
 import androidx.compose.foundation.lazy.items
 import androidx.compose.foundation.rememberScrollState
 import androidx.compose.foundation.verticalScroll
+import androidx.compose.material3.AlertDialog
 import androidx.compose.material3.ButtonDefaults
 import androidx.compose.material3.HorizontalDivider
 import androidx.compose.material3.MaterialTheme
@@ -271,7 +272,7 @@ private fun WorkoutHeader(workout: Workout, onFinish: () -> Unit) {
         Spacer(Modifier.height(Spacing.sm))
         Row(horizontalArrangement = Arrangement.spacedBy(Spacing.md)) {
             HeaderMetric(stringResource(R.string.elapsed_time), Format.duration(workout.durationMillis(now)), Modifier.weight(1f))
-            HeaderMetric(stringResource(R.string.volume), Format.volume(workout.volume, locale) + " kg", Modifier.weight(1f))
+            HeaderMetric(stringResource(R.string.volume), stringResource(R.string.unit_kg, Format.volume(workout.volume, locale)), Modifier.weight(1f))
             HeaderMetric(stringResource(R.string.sets), "${workout.completedSets}/${workout.totalSets}", Modifier.weight(1f))
         }
     }
@@ -294,13 +295,11 @@ private fun HeaderMetric(label: String, value: String, modifier: Modifier = Modi
 @Composable
 private fun FinishDialog(workout: Workout, onConfirm: () -> Unit, onDismiss: () -> Unit) {
     if (!workout.canFinish) {
-        ConfirmDialog(
-            title = stringResource(R.string.finish_nothing_title),
-            text = stringResource(R.string.finish_nothing_body),
-            confirmLabel = stringResource(R.string.ok),
-            dismissLabel = stringResource(R.string.cancel),
-            onConfirm = onDismiss,
-            onDismiss = onDismiss
+        AlertDialog(
+            onDismissRequest = onDismiss,
+            title = { Text(stringResource(R.string.finish_nothing_title)) },
+            text = { Text(stringResource(R.string.finish_nothing_body)) },
+            confirmButton = { TextButton(onClick = onDismiss) { Text(stringResource(R.string.ok)) } }
         )
         return
     }

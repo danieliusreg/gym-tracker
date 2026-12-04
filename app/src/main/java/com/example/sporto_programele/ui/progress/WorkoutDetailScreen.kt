@@ -193,7 +193,7 @@ private fun ExerciseDetailCard(exercise: WorkoutExercise) {
                     modifier = Modifier.weight(1f)
                 )
                 Text(
-                    Format.volume(set.volume, locale) + " kg",
+                    stringResource(R.string.unit_kg, Format.volume(set.volume, locale)),
                     style = MaterialTheme.typography.bodySmall.tabular(),
                     color = MaterialTheme.colorScheme.onSurfaceVariant
                 )

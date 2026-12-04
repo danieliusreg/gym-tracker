@@ -43,6 +43,7 @@ import androidx.compose.ui.Modifier
 import androidx.compose.ui.focus.FocusDirection
 import androidx.compose.ui.focus.FocusRequester
 import androidx.compose.ui.focus.focusRequester
+import androidx.compose.ui.focus.onFocusChanged
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.graphics.SolidColor
 import androidx.compose.ui.platform.LocalFocusManager
@@ -178,16 +179,21 @@ private fun SetRow(
     var repsText by rememberSaveable(set.id) { mutableStateOf(set.reps?.toString() ?: "") }
     var missingValues by rememberSaveable(set.id) { mutableStateOf(false) }
     var menuOpen by remember { mutableStateOf(false) }
+    var weightFocused by remember { mutableStateOf(false) }
+    var repsFocused by remember { mutableStateOf(false) }
 
-    // Keep the fields in sync when the stored value changes from elsewhere
-    // (e.g. a set completed with the previous workout's values).
-    LaunchedEffect(set.weightKg) {
-        if (InputRules.parseWeight(weightText).value != set.weightKg) {
+    // Keep the fields in sync when the stored value changes from elsewhere (e.g. a set
+    // completed with last time's values). While a field is being edited, the text the user
+    // typed wins, so a slower database update can never overwrite fresh input.
+    LaunchedEffect(set.weightKg, weightFocused) {
+        if (!weightFocused && InputRules.parseWeight(weightText).value != set.weightKg) {
             weightText = set.weightKg?.let { Format.weight(it, locale) } ?: ""
         }
     }
-    LaunchedEffect(set.reps) {
-        if (InputRules.parseReps(repsText).value != set.reps) repsText = set.reps?.toString() ?: ""
+    LaunchedEffect(set.reps, repsFocused) {
+        if (!repsFocused && InputRules.parseReps(repsText).value != set.reps) {
+            repsText = set.reps?.toString() ?: ""
+        }
     }
 
     val weight = InputRules.parseWeight(weightText)
@@ -200,9 +206,8 @@ private fun SetRow(
         val newWeight = if (w.isValid) w.value else set.weightKg
         val newReps = if (r.isValid) r.value else set.reps
         val stillDone = set.completed && w.isValid && r.isValid && newWeight != null && newReps != null
-        if (newWeight != set.weightKg || newReps != set.reps || stillDone != set.completed) {
-            onUpdate(newWeight, newReps, stillDone)
-        }
+        // Always write: comparing with `set` could skip a write while an older value is still in flight.
+        onUpdate(newWeight, newReps, stillDone)
     }
 
     fun toggle() {
@@ -271,7 +276,9 @@ private fun SetRow(
                 imeAction = ImeAction.Next,
                 onImeAction = { focusManager.moveFocus(FocusDirection.Next) },
                 description = stringResource(R.string.set_number, number) + ", " + stringResource(R.string.column_kg),
-                modifier = Modifier.weight(1f)
+                modifier = Modifier
+                    .weight(1f)
+                    .onFocusChanged { weightFocused = it.isFocused }
             )
             NumberField(
                 value = repsText,
@@ -285,7 +292,9 @@ private fun SetRow(
                 imeAction = ImeAction.Done,
                 onImeAction = { focusManager.clearFocus() },
                 description = stringResource(R.string.set_number, number) + ", " + stringResource(R.string.column_reps),
-                modifier = Modifier.weight(1f)
+                modifier = Modifier
+                    .weight(1f)
+                    .onFocusChanged { repsFocused = it.isFocused }
             )
             CheckButton(checked = set.completed, number = number, onClick = ::toggle)
         }
@@ -394,8 +403,10 @@ fun ExerciseNameDialog(
     onConfirm: (String) -> Unit,
     onDismiss: () -> Unit
 ) {
-    var field by remember { mutableStateOf(TextFieldValue(initial, TextRange(initial.length))) }
-    var showError by remember { mutableStateOf(false) }
+    var field by rememberSaveable(stateSaver = TextFieldValue.Saver) {
+        mutableStateOf(TextFieldValue(initial, TextRange(initial.length)))
+    }
+    var showError by rememberSaveable { mutableStateOf(false) }
     val focus = remember { FocusRequester() }
     LaunchedEffect(Unit) { focus.requestFocus() }
 

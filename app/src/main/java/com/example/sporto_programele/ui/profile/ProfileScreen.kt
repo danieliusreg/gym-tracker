@@ -248,7 +248,8 @@ private fun ThemeSelector(theme: ThemeMode, onThemeChange: (ThemeMode) -> Unit) 
 @Composable
 private fun LanguageSelector() {
     val inPreview = LocalInspectionMode.current
-    val current = currentLocale().language
+    // values/ is Lithuanian and values-en/ English: any other system language falls back to LT.
+    val current = if (currentLocale().language == "en") "en" else "lt"
     val options = listOf("lt" to R.string.lithuanian, "en" to R.string.english)
     SingleChoiceSegmentedButtonRow(modifier = Modifier.fillMaxWidth()) {
         options.forEachIndexed { index, (tag, label) ->

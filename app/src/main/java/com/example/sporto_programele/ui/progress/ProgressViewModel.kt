@@ -6,6 +6,7 @@ import com.example.sporto_programele.AppContainer
 import com.example.sporto_programele.domain.WeekStats
 import com.example.sporto_programele.domain.Weeks
 import com.example.sporto_programele.domain.Workout
+import com.example.sporto_programele.domain.minuteClock
 import kotlinx.coroutines.flow.SharingStarted
 import kotlinx.coroutines.flow.StateFlow
 import kotlinx.coroutines.flow.combine
@@ -23,9 +24,9 @@ data class ProgressUiState(
 class ProgressViewModel(container: AppContainer) : ViewModel() {
     val state: StateFlow<ProgressUiState> = combine(
         container.workouts.finishedWorkouts,
-        container.settings.weeklyGoal
-    ) { finished, goal ->
-        val now = System.currentTimeMillis()
+        container.settings.weeklyGoal,
+        minuteClock()
+    ) { finished, goal, now ->
         val weeks = Weeks.lastWeeks(finished, CHART_WEEKS, now)
         ProgressUiState(
             loading = false,

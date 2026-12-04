@@ -33,6 +33,11 @@ class WeeksTest {
     }
 
     @Test
+    fun startOfDayIsLocalMidnight() {
+        assertEquals(at(2026, 12, 4, 0), Weeks.startOfDay(at(2026, 12, 4, 23, 59), zone))
+    }
+
+    @Test
     fun sundayBelongsToThePreviousMondaysWeek() {
         // Sunday 2026-12-06 23:59 is still the week that started on Monday 2026-11-30.
         assertEquals(at(2026, 11, 30, 0), Weeks.startOfWeek(at(2026, 12, 6, 23, 59), zone))

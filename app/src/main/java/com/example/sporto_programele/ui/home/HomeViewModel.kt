@@ -6,6 +6,7 @@ import com.example.sporto_programele.AppContainer
 import com.example.sporto_programele.domain.WeekStats
 import com.example.sporto_programele.domain.Weeks
 import com.example.sporto_programele.domain.Workout
+import com.example.sporto_programele.domain.minuteClock
 import kotlinx.coroutines.flow.SharingStarted
 import kotlinx.coroutines.flow.StateFlow
 import kotlinx.coroutines.flow.combine
@@ -31,9 +32,9 @@ class HomeViewModel(container: AppContainer) : ViewModel() {
         workouts.finishedWorkouts,
         workouts.activeWorkout,
         container.settings.weeklyGoal,
-        container.settings.userName
-    ) { finished, active, goal, name ->
-        val now = System.currentTimeMillis()
+        container.settings.userName,
+        minuteClock()
+    ) { finished, active, goal, name, now ->
         HomeUiState(
             loading = false,
             userName = name,

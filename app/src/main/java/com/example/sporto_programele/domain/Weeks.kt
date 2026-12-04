@@ -29,6 +29,16 @@ object Weeks {
         return c.timeInMillis
     }
 
+    fun startOfDay(time: Long, zone: TimeZone = TimeZone.getDefault()): Long {
+        val c = Calendar.getInstance(zone)
+        c.timeInMillis = time
+        c.set(Calendar.HOUR_OF_DAY, 0)
+        c.set(Calendar.MINUTE, 0)
+        c.set(Calendar.SECOND, 0)
+        c.set(Calendar.MILLISECOND, 0)
+        return c.timeInMillis
+    }
+
     /** 0 = Monday … 6 = Sunday. */
     fun dayOfWeekIndex(time: Long, zone: TimeZone = TimeZone.getDefault()): Int {
         val c = Calendar.getInstance(zone)
