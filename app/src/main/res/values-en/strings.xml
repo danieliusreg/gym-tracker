@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Gym Tracker</string>
+    <string name="author">Author</string>
+    <string name="ok">OK</string>
+    <string name="author_group">Group: MKDf-23/2</string>
+    <string name="business_card">Business Card</string>
+    <string name="hello">Hello, Danielius!</string>
+    <string name="profile">Profile</string>
+    <string name="workout">Workout</string>
+    <string name="ready_to_workout">Ready to work out?</string>
+    <string name="start_new_workout">Start a new workout</string>
+    <string name="weekly_progress">Weekly Progress</string>
+    <string name="done_of_goal">%1$d of %2$d workouts</string>
+    <string name="view_progress">View Progress</string>
+    <string name="my_progress">My Progress</string>
+    <string name="statistics">Statistics</string>
+    <string name="completed_workouts">Completed workouts: %1$d</string>
+    <string name="workout_history">Workout History</string>
+    <string name="workout_number">Workout %1$d</string>
+    <string name="exercises_count">Exercises: %1$d</string>
+    <string name="total_volume">Total volume: %1$d kg</string>
+    <string name="exercises">Exercises:</string>
+    <string name="completed">Completed ✓</string>
+    <string name="not_completed">Not completed</string>
+    <string name="add_completed_exercise">Add a completed exercise</string>
+    <string name="exercise_name">Name</string>
+    <string name="weight_kg">Weight (kg)</string>
+    <string name="repetitions">Repetitions</string>
+    <string name="sets">Sets</string>
+    <string name="add_exercise">Add Exercise</string>
+    <string name="added_exercises">Added Exercises</string>
+    <string name="finish_workout">Finish Workout</string>
+    <string name="exercise_volume">Workout volume: %1$d kg</string>
+    <string name="invalid_exercise">Enter valid data in all fields</string>
+    <string name="weekly_workout_goal">Weekly Workout Goal</string>
+    <string name="workouts_per_week">%1$d workouts per week</string>
+    <string name="my_portfolio">My Portfolio</string>
+    <string name="project_name">Project Name</string>
+    <string name="project_description">Description</string>
+    <string name="project_link">Project Link (optional)</string>
+    <string name="add_project">Add Project</string>
+    <string name="saved_projects">Saved Projects</string>
+    <string name="no_projects">No projects yet</string>
+    <string name="open">Open</string>
+    <string name="delete">Delete</string>
+    <string name="project_error">Enter a name, description and valid links (https for images)</string>
+    <string name="my_business_card">My Business Card</string>
+    <string name="multimedia_student">Multimedia Design Student</string>
+    <string name="contacts">Contacts</string>
+    <string name="email_address">Email: %1$s</string>
+    <string name="view_cv">View CV</string>
+    <string name="contact_me">Contact Me</string>
+    <string name="contact_intro">Questions about Gym Tracker? Get in touch!</string>
+    <string name="your_name">Your Name</string>
+    <string name="your_email">Your Email</string>
+    <string name="your_question">Your Question</string>
+    <string name="open_email">Open Email App</string>
+    <string name="invalid_contact">Please complete all fields correctly</string>
+    <string name="no_email_app">No email app found</string>
+    <string name="email_subject">Question about Gym Tracker</string>
+    <string name="email_name_line">Name: %1$s</string>
+    <string name="email_sender_line">Email: %1$s</string>
+    <string name="email_question_line">Question:</string>
+    <string name="language">App Language</string>
+    <string name="lithuanian">Lietuvių</string>
+    <string name="english">English</string>
+
+    <!-- Profilio kamera -->
+    <string name="profile_photo">Profile Photo</string>
+    <string name="take_photo">Take Photo</string>
+    <string name="delete_photo">Delete Photo</string>
+    <string name="photo_save_error">Could not save the photo</string>
+    <string name="photo_delete_error">Could not delete the photo</string>
+    <string name="camera_unavailable">Could not open the camera</string>
+
+    <!-- Portfolio paveikslėliai (Coil) -->
+    <string name="project_image_link">Image URL (optional)</string>
+    <string name="project_image">Project image</string>
+    <string name="image_load_error">Could not load the image</string>
+    <string name="retry_image">Try Again</string>
+    <string name="image_preview_placeholder">Image will appear on the device</string>
+</resources>

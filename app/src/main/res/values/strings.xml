@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Gym Tracker</string>
+    <string name="author">Autorius</string>
+    <string name="ok">Gerai</string>
+    <string name="author_group">Grupė: MKDf-23/2</string>
+    <string name="business_card">Vizitinė kortelė</string>
+    <string name="hello">Sveikas, Danieliau!</string>
+    <string name="profile">Profilis</string>
+    <string name="workout">Treniruotė</string>
+    <string name="ready_to_workout">Pasiruošęs sportuoti?</string>
+    <string name="start_new_workout">Pradėti naują treniruotę</string>
+    <string name="weekly_progress">Savaitės progresas</string>
+    <string name="done_of_goal">%1$d iš %2$d treniruočių</string>
+    <string name="view_progress">Peržiūrėti progresą</string>
+    <string name="my_progress">Mano progresas</string>
+    <string name="statistics">Statistika</string>
+    <string name="completed_workouts">Atliktos treniruotės: %1$d</string>
+    <string name="workout_history">Treniruočių istorija</string>
+    <string name="workout_number">Treniruotė %1$d</string>
+    <string name="exercises_count">Pratimų: %1$d</string>
+    <string name="total_volume">Bendra apimtis: %1$d kg</string>
+    <string name="exercises">Pratimai:</string>
+    <string name="completed">Atliktas ✓</string>
+    <string name="not_completed">Neatliktas</string>
+    <string name="add_completed_exercise">Pridėk atliktą pratimą</string>
+    <string name="exercise_name">Pavadinimas</string>
+    <string name="weight_kg">Svoris (kg)</string>
+    <string name="repetitions">Pakartojimai</string>
+    <string name="sets">Serijos</string>
+    <string name="add_exercise">Pridėti pratimą</string>
+    <string name="added_exercises">Pridėti pratimai</string>
+    <string name="finish_workout">Baigti treniruotę</string>
+    <string name="exercise_volume">Treniruotės apimtis: %1$d kg</string>
+    <string name="invalid_exercise">Įveskite visus duomenis teisingai</string>
+    <string name="weekly_workout_goal">Savaitės treniruočių tikslas</string>
+    <string name="workouts_per_week">%1$d treniruotės per savaitę</string>
+    <string name="my_portfolio">Mano portfolio</string>
+    <string name="project_name">Projekto pavadinimas</string>
+    <string name="project_description">Aprašymas</string>
+    <string name="project_link">Projekto nuoroda (nebūtina)</string>
+    <string name="add_project">Pridėti projektą</string>
+    <string name="saved_projects">Išsaugoti projektai</string>
+    <string name="no_projects">Projektų dar nėra</string>
+    <string name="open">Atidaryti</string>
+    <string name="delete">Trinti</string>
+    <string name="project_error">Įveskite pavadinimą, aprašymą ir teisingas nuorodas (paveikslėliui – https)</string>
+    <string name="my_business_card">Mano vizitinė kortelė</string>
+    <string name="multimedia_student">Multimedijos dizaino studentas</string>
+    <string name="contacts">Kontaktai</string>
+    <string name="email_address">El. paštas: %1$s</string>
+    <string name="view_cv">Peržiūrėti CV</string>
+    <string name="contact_me">Susisiekti su manimi</string>
+    <string name="contact_intro">Turite klausimų apie Gym Tracker? Parašykite!</string>
+    <string name="your_name">Jūsų vardas</string>
+    <string name="your_email">Jūsų el. paštas</string>
+    <string name="your_question">Jūsų klausimas</string>
+    <string name="open_email">Atidaryti el. paštą</string>
+    <string name="invalid_contact">Užpildykite visus laukus teisingai</string>
+    <string name="no_email_app">Nerasta el. pašto programėlė</string>
+    <string name="email_subject">Klausimas apie Gym Tracker</string>
+    <string name="email_name_line">Vardas: %1$s</string>
+    <string name="email_sender_line">El. paštas: %1$s</string>
+    <string name="email_question_line">Klausimas:</string>
+    <string name="language">Programėlės kalba</string>
+    <string name="lithuanian">Lietuvių</string>
+    <string name="english">English</string>
+
+    <!-- Profilio kamera -->
+    <string name="profile_photo">Profilio nuotrauka</string>
+    <string name="take_photo">Nufotografuoti</string>
+    <string name="delete_photo">Ištrinti nuotrauką</string>
+    <string name="photo_save_error">Nepavyko išsaugoti nuotraukos</string>
+    <string name="photo_delete_error">Nepavyko ištrinti nuotraukos</string>
+    <string name="camera_unavailable">Nepavyko atidaryti kameros</string>
+
+    <!-- Portfolio paveikslėliai (Coil) -->
+    <string name="project_image_link">Paveikslėlio nuoroda (nebūtina)</string>
+    <string name="project_image">Projekto paveikslėlis</string>
+    <string name="image_load_error">Nepavyko įkelti paveikslėlio</string>
+    <string name="retry_image">Bandyti dar kartą</string>
+    <string name="image_preview_placeholder">Paveikslėlis bus matomas telefone</string>
+</resources>
