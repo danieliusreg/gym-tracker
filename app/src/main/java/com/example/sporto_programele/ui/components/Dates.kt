@@ -22,6 +22,12 @@ object Dates {
     /** "2026 m. gruodis" / "December 2026" */
     fun month(time: Long, locale: Locale) = format("LLLLyyyy", time, locale)
 
-    /** "12-01" / "12/1" for chart labels */
-    fun dayMonth(time: Long, locale: Locale) = format("Md", time, locale)
+    /**
+     * Short day and month for chart labels: "30.11" in Lithuanian, "11/30" in US English,
+     * "30/11" in UK English. Lithuanian is fixed because the CLDR pattern ("11-30") is
+     * not how dates are usually written in everyday Lithuanian.
+     */
+    fun dayMonth(time: Long, locale: Locale): String =
+        if (locale.language == "lt") SimpleDateFormat("dd.MM", locale).format(Date(time))
+        else format("Md", time, locale)
 }
